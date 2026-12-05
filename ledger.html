@@ -641,6 +641,38 @@ true of that correction and is superseded here.</p>
       the registered mapping (0.001) passes.</li>
 </ol>
 
+<h3>Correction No. 4 &mdash; CC-GMP TR for October 2026 computed without the October distributions</h3>
+<p><em>Published 2026-12-05. Introduced 2026-11-06 (issue No. 3, in the level as already corrected by Correction No. 3); discovered 2026-12-05.</em></p>
+
+<p><strong>What was wrong.</strong> The CC-GMP TR level for 31 October 2026 was published at 65,432.16
+(&minus;0.354% for the month). On the registered implementation it is 65,541.71 (&minus;0.187%).
+The difference is +0.167 points of monthly return, or +109.55 index points.</p>
+
+<p><strong>The cause.</strong> The registered implementation measures each sleeve on Yahoo Finance adjusted
+closes, which include distributions. October was computed on unadjusted closing prices for the bond ETFs
+(IEF, BWX, LQD, HYG, EMB, MBB, WIP), so the distributions that went ex on 1 October 2026 were left out.
+Recomputing October on unadjusted closes reproduces the published &minus;0.354% to within 0.000001 points;
+on adjusted closes it is &minus;0.187%. TIP and the equity and gold ETFs paid no distribution in October and
+were not affected. September 2026, computed by the frozen code, used adjusted closes and is reproduced
+within 0.001 points.</p>
+
+<p><strong>How it was found.</strong> Before November was computed, the TR code recomputed the previous
+published month, as the remedies to Correction No. 3 require. October failed the 0.002-point gate by 0.167
+points.</p>
+
+<p><strong>Effect on other published series: none.</strong> The composition issues (Nos. 1 to 3) do not
+depend on the TR series, and TR levels up to 30 September 2026 are unchanged. The level for 30 November
+2026 (64,291.69) is chained on the corrected October level.</p>
+
+<p><strong>Remedies.</strong></p>
+<ol>
+  <li>The October 2026 row of cc_gmp_tr.csv is corrected. The figure first published remains visible here, in
+      release note No. 3 and in the Zenodo deposit
+      (<a href="https://doi.org/10.5281/zenodo.24863593"><code>10.5281/zenodo.24863593</code></a>).</li>
+  <li>The reconstructed TR code reads adjusted closes only, and its month-end values are checked against the
+      previous published month before each extension.</li>
+</ol>
+
 <footer class="site">
   <h2>Disclaimer</h2>
   <p>This publication is independent, non-commercial research provided for informational and

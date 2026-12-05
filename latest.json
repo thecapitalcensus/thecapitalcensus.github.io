@@ -1,45 +1,44 @@
 {
- "asof": "2026-10-31",
- "published": "2026-11-06T08:29:08",
- "corrected": "2026-11-06 (Correction No. 2: credit scope of A9')",
- "total_usd_tn": 238.084,
+ "asof": "2026-11-30",
+ "published": "2026-12-05T00:00:00",
+ "total_usd_tn": 234.1115,
  "sleeves": [
   {
    "name": "Global equity",
-   "weight_pct": 48.1781,
-   "usd_tn": 114.7045
+   "weight_pct": 47.5859,
+   "usd_tn": 111.404
   },
   {
    "name": "DM government bonds",
-   "weight_pct": 18.8946,
-   "usd_tn": 44.985
+   "weight_pct": 19.2717,
+   "usd_tn": 45.1173
   },
   {
    "name": "Credit",
-   "weight_pct": 15.9512,
+   "weight_pct": 16.2218,
    "usd_tn": 37.9772
   },
   {
    "name": "Securitised",
-   "weight_pct": 6.2617,
-   "usd_tn": 14.9082
+   "weight_pct": 6.3739,
+   "usd_tn": 14.9221
   },
   {
    "name": "EM debt",
-   "weight_pct": 3.9705,
+   "weight_pct": 4.0379,
    "usd_tn": 9.4531
   },
   {
    "name": "Inflation-linked",
-   "weight_pct": 1.777,
+   "weight_pct": 1.8071,
    "usd_tn": 4.2307
   },
   {
    "name": "Gold",
-   "weight_pct": 4.9669,
-   "usd_tn": 11.8253
+   "weight_pct": 4.7017,
+   "usd_tn": 11.0072
   }
  ],
- "source": "CC-GMP Index, issue 2026-10-31, corrected (seven published sleeves)",
+ "source": "CC-GMP Index, issue 2026-11-30 (seven published sleeves)",
  "licence": "CC BY-NC 4.0"
 }
